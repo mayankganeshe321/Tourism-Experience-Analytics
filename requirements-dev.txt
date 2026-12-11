@@ -1,0 +1,7 @@
+# Developer / notebook tooling (optional).
+-r requirements.txt
+nbformat>=5.9
+nbclient>=0.9
+ipykernel>=6.29
+jupyterlab>=4.0
+pytest>=8.0
