@@ -1,0 +1,115 @@
+{
+  "task": "regression",
+  "target": "Rating",
+  "split": {
+    "n_train": 42344,
+    "n_test": 10586
+  },
+  "holdout": [
+    {
+      "model": "Baseline (global mean)",
+      "MSE": 0.942299188064049,
+      "RMSE": 0.9707209630290514,
+      "MAE": 0.7619142917996168,
+      "R2": -2.9001703705233695e-08
+    },
+    {
+      "model": "XGBoost",
+      "MSE": 0.8208455675490308,
+      "RMSE": 0.9060052800889357,
+      "MAE": 0.708534707334797,
+      "R2": 0.128890694428618
+    },
+    {
+      "model": "LightGBM",
+      "MSE": 0.8233481745666058,
+      "RMSE": 0.9073853506458024,
+      "MAE": 0.7095393946261693,
+      "R2": 0.12623484252738004
+    }
+  ],
+  "cross_validation": [
+    {
+      "model": "XGBoost",
+      "cv_RMSE_mean": 0.9044471009434683,
+      "cv_RMSE_std": 0.0025814090309534935,
+      "cv_MAE_mean": 0.7085466230678853,
+      "cv_MAE_std": 0.003716706909404993,
+      "cv_R2_mean": 0.13154341965899707,
+      "cv_R2_std": 0.004850185322998432
+    },
+    {
+      "model": "LightGBM",
+      "cv_RMSE_mean": 0.9057203684446696,
+      "cv_RMSE_std": 0.0035458022177243084,
+      "cv_MAE_mean": 0.708856408000513,
+      "cv_MAE_std": 0.0041390415193858195,
+      "cv_R2_mean": 0.12908981935674485,
+      "cv_R2_std": 0.006804264860433785
+    }
+  ],
+  "best_model": "XGBoost",
+  "deployment_model": "XGBoost (retrained on 100%)",
+  "feature_importance": [
+    {
+      "feature": "AttractionPopularity",
+      "importance": 11.896854400634766
+    },
+    {
+      "feature": "AttractionId",
+      "importance": 11.156989097595215
+    },
+    {
+      "feature": "SeasonCode",
+      "importance": 8.836525917053223
+    },
+    {
+      "feature": "AttractionTypeId",
+      "importance": 5.582385540008545
+    },
+    {
+      "feature": "UserContinentCode",
+      "importance": 3.792357921600342
+    },
+    {
+      "feature": "UserRegionCode",
+      "importance": 3.777024984359741
+    },
+    {
+      "feature": "VisitYear",
+      "importance": 3.628823757171631
+    },
+    {
+      "feature": "UserCountryFreq",
+      "importance": 3.2679271697998047
+    },
+    {
+      "feature": "AttractionCityId",
+      "importance": 3.2418224811553955
+    },
+    {
+      "feature": "MonthCos",
+      "importance": 3.1843509674072266
+    },
+    {
+      "feature": "MonthSin",
+      "importance": 3.012420892715454
+    },
+    {
+      "feature": "UserCityFreq",
+      "importance": 2.9959630966186523
+    },
+    {
+      "feature": "VisitMonth",
+      "importance": 2.956824541091919
+    },
+    {
+      "feature": "VisitModeCode",
+      "importance": 2.936020851135254
+    },
+    {
+      "feature": "UserVisitCount",
+      "importance": 2.8392276763916016
+    }
+  ]
+}

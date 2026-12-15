@@ -1,0 +1,50 @@
+{
+  "catalog_size": 30,
+  "users": 33530,
+  "cf_rating_prediction": {
+    "MSE": 0.8232600133353045,
+    "RMSE": 0.9073367695267863,
+    "MAE": 0.7124188570746421,
+    "R2": 0.10715075689162368,
+    "pairs_evaluated": 9032
+  },
+  "ranking": {
+    "users_evaluated": 500,
+    "k": 10,
+    "precision@10": 0.066,
+    "recall@10": 0.66,
+    "MAP": 0.25672698412698414
+  },
+  "mean_rating_by_attraction": {
+    "Mount Semeru Volcano": 4.699,
+    "Waterbom Bali": 4.647,
+    "Bromo Tengger Semeru National Park": 4.612,
+    "Khayangan Reflexology & Massage": 4.571,
+    "Jomblang Cave": 4.504,
+    "Jodipan Colorful Village": 4.318,
+    "Nusa Dua Beach": 4.276,
+    "Sacred Monkey Forest Sanctuary": 4.267,
+    "Ullen Sentalu Museum": 4.257,
+    "Uluwatu Temple": 4.219,
+    "Sempu Island": 4.208,
+    "Tanah Lot Temple": 4.195,
+    "Ramayana Ballet at Prambanan": 4.18,
+    "Tegalalang Rice Terrace": 4.158,
+    "Sewu Temple": 4.125,
+    "Goa Cina Beach": 4.093,
+    "Merapi Volcano": 4.079,
+    "Museum Malang Tempo Doeloe": 4.032,
+    "Balekambang Beach": 4.028,
+    "Sanur Beach": 3.976,
+    "Coban Rondo Waterfall": 3.964,
+    "Ratu Boko Temple": 3.936,
+    "Tegenungan Waterfall": 3.895,
+    "Malioboro Road": 3.869,
+    "Kalibiru National Park": 3.846,
+    "Water Castle (Tamansari)": 3.815,
+    "Seminyak Beach": 3.801,
+    "Malang City Square": 3.578,
+    "Yogyakarta Palace": 3.539,
+    "Kuta Beach - Bali": 3.415
+  }
+}

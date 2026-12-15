@@ -1,0 +1,59 @@
+{
+  "rows": 52930,
+  "users": 33530,
+  "attractions": 30,
+  "attraction_types": 17,
+  "countries": 152,
+  "mean_rating": 4.1577,
+  "rating_std": 0.9705,
+  "visit_mode_share": {
+    "Couples": 0.4085,
+    "Family": 0.2875,
+    "Friends": 0.2068,
+    "Solo": 0.0855,
+    "Business": 0.0118
+  },
+  "top_attractions_by_visits": {
+    "Sacred Monkey Forest Sanctuary": 13198,
+    "Waterbom Bali": 6429,
+    "Tegalalang Rice Terrace": 5815,
+    "Uluwatu Temple": 3359,
+    "Tanah Lot Temple": 3352,
+    "Sanur Beach": 3044,
+    "Seminyak Beach": 2914,
+    "Kuta Beach - Bali": 2765,
+    "Merapi Volcano": 2235,
+    "Tegenungan Waterfall": 2190
+  },
+  "top_countries_by_users": {
+    "United States": 6844,
+    "Australia": 6144,
+    "Canada": 3247,
+    "Indonesia": 2890,
+    "United Kingdom": 2076,
+    "Singapore": 1814,
+    "India": 1618,
+    "Malaysia": 909,
+    "New Zealand": 854,
+    "South Africa": 529
+  },
+  "mean_rating_by_mode": {
+    "Business": 4.313,
+    "Couples": 4.1166,
+    "Family": 4.2187,
+    "Friends": 4.1741,
+    "Solo": 4.0882
+  },
+  "visits_by_year": {
+    "2013": 2983,
+    "2014": 4808,
+    "2015": 8687,
+    "2016": 12823,
+    "2017": 9444,
+    "2018": 7461,
+    "2019": 5913,
+    "2020": 529,
+    "2021": 35,
+    "2022": 247
+  }
+}
